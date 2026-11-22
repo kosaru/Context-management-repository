@@ -2618,6 +2618,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n501310984282": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n501310984282",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n519ffb4416b0": {
       "analysis_label": "第6期：2026-03-23〜05-01の残り16記事",
       "analysis_ref": "analysis/PHASE_06_2026-03-23_TO_05-01.md",
@@ -6069,6 +6086,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nbdb89b79d02c": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nbdb89b79d02c",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nbe27d59ccc74": {
       "analysis_label": "未割り当て",
       "analysis_ref": "",
@@ -8570,5 +8604,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-15T10:46:35+00:00"
+  "updated_at": "2026-11-22T11:14:30+00:00"
 }

@@ -4335,6 +4335,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n831e001fab4e": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n831e001fab4e",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n83282ab66f38": {
       "analysis_label": "個別記事カード",
       "analysis_ref": "articles/cards/2026-06-01-n83282ab66f38.md",
@@ -8604,5 +8621,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-22T11:14:30+00:00"
+  "updated_at": "2026-11-23T06:55:57+00:00"
 }

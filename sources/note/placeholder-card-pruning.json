@@ -623,10 +623,15 @@
       "reason": "not_covered_elsewhere"
     },
     {
+      "note_id": "n831e001fab4e",
+      "path": "articles/cards/2026-11-22-n831e001fab4e.md",
+      "reason": "not_covered_elsewhere"
+    },
+    {
       "note_id": "nbdb89b79d02c",
       "path": "articles/cards/2026-11-22-nbdb89b79d02c.md",
       "reason": "not_covered_elsewhere"
     }
   ],
-  "preserved_unreviewed_count": 125
+  "preserved_unreviewed_count": 126
 }

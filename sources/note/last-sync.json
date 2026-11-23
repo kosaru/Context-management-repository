@@ -1,10 +1,10 @@
 {
   "bootstrapped_catalog_records": 0,
   "complete_discovery": true,
-  "discovered_count": 506,
+  "discovered_count": 507,
   "discovery": {
     "complete": true,
-    "discovered_count": 506,
+    "discovered_count": 507,
     "endpoint": "https://note.com/api/v2/creators/shirokuma1970/contents",
     "method": "creator-api",
     "pages": [
@@ -598,25 +598,25 @@
       },
       {
         "is_last_page": true,
-        "items_found": 2,
-        "new_note_ids": 2,
+        "items_found": 3,
+        "new_note_ids": 3,
         "page": 85,
         "status_code": 200
       }
     ],
     "termination_reason": "explicit_last_page"
   },
-  "events_written": 2,
+  "events_written": 1,
   "failure_count": 0,
   "failures": [],
-  "fetched_count": 2,
+  "fetched_count": 1,
   "limit": 0,
   "metadata_change_count": 0,
   "missing_from_public_index_count": 0,
-  "new_card_count": 2,
+  "new_card_count": 1,
   "profile": "https://note.com/shirokuma1970",
-  "recorded_at": "2026-11-22T11:13:54+00:00",
-  "seen_note_ids": 506,
-  "source_changed_count": 2,
+  "recorded_at": "2026-11-23T06:55:07+00:00",
+  "seen_note_ids": 507,
+  "source_changed_count": 1,
   "verify_all": false
 }

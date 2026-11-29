@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：157件
+- 確認待ち：172件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1191,6 +1191,126 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/nbdb89b79d02c
+
+### [護身術の入り口は、普段の自分に意識を向けることから始まる――日常生活の中でできる、とても簡単な稽古](../articles/cards/2026-11-23-nd708a885e9fe.md)
+
+- note ID：`nd708a885e9fe`
+- 公開日：2026-11-23
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nd708a885e9fe
+
+### [なぜ私は、この炎上に首を突っ込んだのか](../articles/cards/2026-11-24-n2e8b190a0364.md)
+
+- note ID：`n2e8b190a0364`
+- 公開日：2026-11-24
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n2e8b190a0364
+
+### [荒れたのは、内容ではなく議論の進め方だった――ある炎上と、SNSの議論がなぜ長引くのか](../articles/cards/2026-11-24-na23724636dd8.md)
+
+- note ID：`na23724636dd8`
+- 公開日：2026-11-24
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/na23724636dd8
+
+### [最後に残ったアカウント――jyube氏の1週間と、この炎上の収束](../articles/cards/2026-11-24-ndf01e124d409.md)
+
+- note ID：`ndf01e124d409`
+- 公開日：2026-11-24
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndf01e124d409
+
+### [炎上は、誰を失ったのか ― 中間層の沈黙と離脱](../articles/cards/2026-11-25-n3b9d0479d877.md)
+
+- note ID：`n3b9d0479d877`
+- 公開日：2026-11-25
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n3b9d0479d877
+
+### [武術・武道は、何を「護身」として教えてきたのか――船越義珍、宮城長順の教えと危機管理学のリスクマネージメント・クライシスマネージメントから考える](../articles/cards/2026-11-25-ndc689dc11454.md)
+
+- note ID：`ndc689dc11454`
+- 公開日：2026-11-25
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndc689dc11454
+
+### [正論が暴力になるとき ― ある炎上への私の対応](../articles/cards/2026-11-25-ndda8c9399006.md)
+
+- note ID：`ndda8c9399006`
+- 公開日：2026-11-25
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndda8c9399006
+
+### [誰でも何歳からでもできる護身マネジメント――リスクマネジメントとクライシスマネジメントを一般常識に](../articles/cards/2026-11-26-n0aefc31e6fd6.md)
+
+- note ID：`n0aefc31e6fd6`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n0aefc31e6fd6
+
+### [できないことを「できる！」と勘違いさせられることの危険性――リスクマネジメントから考える武術・武道の修行と指導員の責任](../articles/cards/2026-11-26-n61d116e75526.md)
+
+- note ID：`n61d116e75526`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n61d116e75526
+
+### [リスクに対して正しく恐れるということ――当たり前のことを当たり前にやるために、マーケティングに踊らされない](../articles/cards/2026-11-26-n73bb09533f6b.md)
+
+- note ID：`n73bb09533f6b`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n73bb09533f6b
+
+### [何も起きなかったという成果――当たり前のことを当たり前にやるというリスクマネジメントとクライシスマネジメント](../articles/cards/2026-11-26-n8690498d0c97.md)
+
+- note ID：`n8690498d0c97`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n8690498d0c97
+
+### [青木真也が「法治国家」という言葉で本当に伝えたかったこと――リスクマネジメントとしての護身と、クライシスマネジメントを利用した恐怖マーケティング](../articles/cards/2026-11-26-n86f36dfdb83b.md)
+
+- note ID：`n86f36dfdb83b`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n86f36dfdb83b
+
+### [できないことを「できる！」と勘違いさせられることの危険性は、仕事にも共通する――プロジェクトマネジメントとITサービスマネジメントから考える、能力の認識とマネージャーの責任](../articles/cards/2026-11-26-n8debc71843e0.md)
+
+- note ID：`n8debc71843e0`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n8debc71843e0
+
+### [何のために武術や武道の道場に通うのか――自分自身の目的を明確にすること、そして尊敬できる師匠を探すこと](../articles/cards/2026-11-26-n94c5a0f9757a.md)
+
+- note ID：`n94c5a0f9757a`
+- 公開日：2026-11-26
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n94c5a0f9757a
+
+### [「結末」のその後――jyube氏の続いた5日間](../articles/cards/2026-11-28-n3d6d568dccae.md)
+
+- note ID：`n3d6d568dccae`
+- 公開日：2026-11-28
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n3d6d568dccae
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

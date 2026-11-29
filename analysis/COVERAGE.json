@@ -289,6 +289,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n0aefc31e6fd6": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n0aefc31e6fd6",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n0ce7ae17c98f": {
       "analysis_label": "第6期：2026-03-23〜05-01の残り16記事",
       "analysis_ref": "analysis/PHASE_06_2026-03-23_TO_05-01.md",
@@ -1377,6 +1394,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n2e8b190a0364": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n2e8b190a0364",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n2f379dd24aa9": {
       "analysis_label": "個別記事カード",
       "analysis_ref": "articles/cards/2026-02-02-n2f379dd24aa9.md",
@@ -1887,6 +1921,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n3b9d0479d877": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n3b9d0479d877",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n3c1766637717": {
       "analysis_label": "個別記事カード",
       "analysis_ref": "articles/cards/2026-01-31-n3c1766637717.md",
@@ -1985,6 +2036,23 @@
       "covered_title": "",
       "defer_reason": "",
       "note_id": "n3d35fb134efb",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n3d6d568dccae": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n3d6d568dccae",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -3247,6 +3315,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n61d116e75526": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n61d116e75526",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n6250a7b362d9": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -3753,6 +3838,23 @@
       "covered_title": "日本人がAIに感じる違和感の正体",
       "defer_reason": "",
       "note_id": "n7387d9ec4da3",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n73bb09533f6b": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n73bb09533f6b",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -4437,6 +4539,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n8690498d0c97": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n8690498d0c97",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n86983a65b829": {
       "analysis_label": "第5期：2026-03-24〜03-31",
       "analysis_ref": "analysis/PHASE_05_2026-03-24_TO_03-31.md",
@@ -4450,6 +4569,23 @@
       "covered_title": "文明の衝突から文明の保存へ",
       "defer_reason": "",
       "note_id": "n86983a65b829",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n86f36dfdb83b": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n86f36dfdb83b",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -4603,6 +4739,23 @@
       "covered_title": "安全設計は未来を削るのか",
       "defer_reason": "",
       "note_id": "n8d6faf233086",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n8debc71843e0": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n8debc71843e0",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -4875,6 +5028,23 @@
       "covered_title": "【改訂版】AIの問題はなぜ部分最適に陥るのか",
       "defer_reason": "",
       "note_id": "n9440f0adbd4f",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n94c5a0f9757a": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n94c5a0f9757a",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -5317,6 +5487,23 @@
       "covered_title": "勝手に危険判定するな",
       "defer_reason": "",
       "note_id": "na1decf2aaec6",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "na23724636dd8": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "na23724636dd8",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -7089,6 +7276,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nd708a885e9fe": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nd708a885e9fe",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nd72640c87b72": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -7225,6 +7429,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "ndc689dc11454": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "ndc689dc11454",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "ndcbd0a4e9120": {
       "analysis_label": "未割り当て",
       "analysis_ref": "",
@@ -7276,6 +7497,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "ndda8c9399006": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "ndda8c9399006",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nde5b7a4c660b": {
       "analysis_label": "第2期：2026-02-11〜02-27",
       "analysis_ref": "analysis/PHASE_02_2026-02-11_TO_02-27.md",
@@ -7306,6 +7544,23 @@
       "covered_title": "現代企業はどこで詰まっているのか",
       "defer_reason": "",
       "note_id": "nde79757e16b8",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "ndf01e124d409": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "ndf01e124d409",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -8621,5 +8876,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-23T06:57:32+00:00"
+  "updated_at": "2026-11-29T11:51:51+00:00"
 }

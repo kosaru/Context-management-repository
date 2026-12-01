@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-29T11:51:29.488699+00:00",
+  "recorded_at": "2026-12-01T22:07:57.317661+00:00",
   "method": "creator-api",
   "endpoint": "https://note.com/api/v2/creators/shirokuma1970/contents",
   "pages": [
@@ -609,15 +609,29 @@
       "page": 87,
       "items_found": 6,
       "new_note_ids": 6,
+      "is_last_page": false,
+      "status_code": 200
+    },
+    {
+      "page": 88,
+      "items_found": 6,
+      "new_note_ids": 6,
+      "is_last_page": false,
+      "status_code": 200
+    },
+    {
+      "page": 89,
+      "items_found": 1,
+      "new_note_ids": 1,
       "is_last_page": true,
       "status_code": 200
     }
   ],
-  "discovered_count": 522,
+  "discovered_count": 529,
   "complete": true,
   "termination_reason": "explicit_last_page",
   "sync_report": {
-    "recorded_at": "2026-11-29T11:50:44+00:00",
+    "recorded_at": "2026-12-01T21:58:27+00:00",
     "profile": "https://note.com/shirokuma1970",
     "discovery": {
       "method": "creator-api",
@@ -1229,26 +1243,40 @@
           "page": 87,
           "items_found": 6,
           "new_note_ids": 6,
+          "is_last_page": false,
+          "status_code": 200
+        },
+        {
+          "page": 88,
+          "items_found": 6,
+          "new_note_ids": 6,
+          "is_last_page": false,
+          "status_code": 200
+        },
+        {
+          "page": 89,
+          "items_found": 1,
+          "new_note_ids": 1,
           "is_last_page": true,
           "status_code": 200
         }
       ],
-      "discovered_count": 522,
+      "discovered_count": 529,
       "complete": true,
       "termination_reason": "explicit_last_page"
     },
     "complete_discovery": true,
-    "verify_all": false,
+    "verify_all": true,
     "limit": 0,
     "bootstrapped_catalog_records": 0,
-    "discovered_count": 522,
-    "seen_note_ids": 522,
-    "fetched_count": 15,
-    "source_changed_count": 15,
+    "discovered_count": 529,
+    "seen_note_ids": 529,
+    "fetched_count": 529,
+    "source_changed_count": 7,
     "metadata_change_count": 0,
-    "new_card_count": 15,
+    "new_card_count": 7,
     "missing_from_public_index_count": 0,
-    "events_written": 15,
+    "events_written": 7,
     "failure_count": 0,
     "failures": []
   }

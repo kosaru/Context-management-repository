@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：172件
+- 確認待ち：179件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1311,6 +1311,62 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n3d6d568dccae
+
+### [炎上マーケティングのネットワーク――二つの炎上をつなぐ線](../articles/cards/2026-11-29-n0c206bdba55e.md)
+
+- note ID：`n0c206bdba55e`
+- 公開日：2026-11-29
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n0c206bdba55e
+
+### [炎上マーケティングの功罪――焼畑の収穫と、延焼の代償](../articles/cards/2026-11-29-nb767d3705125.md)
+
+- note ID：`nb767d3705125`
+- 公開日：2026-11-29
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nb767d3705125
+
+### [SNS上のヒーローとヒール――他の人が言えないことを引き受ける義憤の人たち](../articles/cards/2026-11-30-n1fc61ea798b2.md)
+
+- note ID：`n1fc61ea798b2`
+- 公開日：2026-11-30
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n1fc61ea798b2
+
+### [SNS上での護身術――自分の信用と、大切な場所を守るために](../articles/cards/2026-11-30-n712522ccd36d.md)
+
+- note ID：`n712522ccd36d`
+- 公開日：2026-11-30
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n712522ccd36d
+
+### [炎上マーケティングの具体的な手口を知るための公開資料](../articles/cards/2026-11-30-n8dff65cca815.md)
+
+- note ID：`n8dff65cca815`
+- 公開日：2026-11-30
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n8dff65cca815
+
+### [炎上マーケティングから身を守るために――その具体的な手口の推測と無効化](../articles/cards/2026-11-30-na9a0eae913ce.md)
+
+- note ID：`na9a0eae913ce`
+- 公開日：2026-11-30
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/na9a0eae913ce
+
+### [武道に人間性を養う機能はあるのか――武に捕らわれ、道を踏み外さないための武訓](../articles/cards/2026-12-01-n854987506572.md)
+
+- note ID：`n854987506572`
+- 公開日：2026-12-01
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n854987506572
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

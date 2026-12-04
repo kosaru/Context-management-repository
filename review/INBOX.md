@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：180件
+- 確認待ち：186件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1375,6 +1375,54 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n1a18030d0b13
+
+### [当事者間の問題と、公共の問い――jyube氏の理屈の整理と、この炎上の切り分け](../articles/cards/2026-12-03-n7ffc3ffdbdf2.md)
+
+- note ID：`n7ffc3ffdbdf2`
+- 公開日：2026-12-03
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n7ffc3ffdbdf2
+
+### [生成AIで文章を書いたからといって、正しいことを言えるわけではない――生成AIを使って文章を書く者としての責任](../articles/cards/2026-12-03-na3c17746995f.md)
+
+- note ID：`na3c17746995f`
+- 公開日：2026-12-03
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/na3c17746995f
+
+### [立証責任は誰にあるのか――「検証すべき」という言葉が生み出す非対称な議論](../articles/cards/2026-12-03-nc1de894aa1e7.md)
+
+- note ID：`nc1de894aa1e7`
+- 公開日：2026-12-03
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nc1de894aa1e7
+
+### [生成AIの「ただし」は、本当に論理的なのか――悪魔の証明、ストローマン論法、そして留保が引き起こす問題](../articles/cards/2026-12-04-n1f63d8cf28b1.md)
+
+- note ID：`n1f63d8cf28b1`
+- 公開日：2026-12-04
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n1f63d8cf28b1
+
+### [結論を固定したままでは、訂正はできない――誰が、何のために検証するのか。何をもって検証を終えるのか](../articles/cards/2026-12-04-nc4fe2e3ece2d.md)
+
+- note ID：`nc4fe2e3ece2d`
+- 公開日：2026-12-04
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nc4fe2e3ece2d
+
+### [結論を固定して生成AIに論理を構築させることの危険性――思考を支援する道具が、詭弁を大量生産する道具になるとき](../articles/cards/2026-12-04-nf502d7b880b5.md)
+
+- note ID：`nf502d7b880b5`
+- 公開日：2026-12-04
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nf502d7b880b5
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

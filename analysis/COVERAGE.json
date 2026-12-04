@@ -901,6 +901,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n1f63d8cf28b1": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n1f63d8cf28b1",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n1f714c925910": {
       "analysis_label": "個別記事カード",
       "analysis_ref": "articles/cards/2026-02-19-n1f714c925910.md",
@@ -4335,6 +4352,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n7ffc3ffdbdf2": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n7ffc3ffdbdf2",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n80367349ac82": {
       "analysis_label": "未割り当て",
       "analysis_ref": "",
@@ -5678,6 +5712,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "na3c17746995f": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "na3c17746995f",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "na588cf3c893d": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -6630,6 +6681,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nc1de894aa1e7": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nc1de894aa1e7",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nc24f294a5055": {
       "analysis_label": "第4期：2026-03-14〜03-21",
       "analysis_ref": "analysis/PHASE_04_2026-03-14_TO_03-21.md",
@@ -6745,6 +6813,23 @@
       "covered_title": "語る場と決める場を戦術的に混ぜると、民主主義は本質を見失う",
       "defer_reason": "",
       "note_id": "nc4e09a46f8d0",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "nc4fe2e3ece2d": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nc4fe2e3ece2d",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -8602,6 +8687,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nf502d7b880b5": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nf502d7b880b5",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nf50490e7fe22": {
       "analysis_label": "第2期：2026-02-11〜02-27",
       "analysis_ref": "analysis/PHASE_02_2026-02-11_TO_02-27.md",
@@ -9012,5 +9114,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T08:11:13+00:00"
+  "updated_at": "2026-12-04T02:36:05+00:00"
 }

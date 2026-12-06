@@ -3213,6 +3213,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n599941080ae1": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n599941080ae1",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n5a4fe222a45d": {
       "analysis_label": "個別記事カード",
       "analysis_ref": "articles/cards/2026-02-12-n5a4fe222a45d.md",
@@ -6732,6 +6749,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nc36dac94d500": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nc36dac94d500",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nc404395b3001": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -9114,5 +9148,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:37:52+00:00"
+  "updated_at": "2026-12-06T11:47:27+00:00"
 }

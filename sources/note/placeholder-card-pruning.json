@@ -768,6 +768,11 @@
       "reason": "not_covered_elsewhere"
     },
     {
+      "note_id": "nc36dac94d500",
+      "path": "articles/cards/2026-12-04-nc36dac94d500.md",
+      "reason": "not_covered_elsewhere"
+    },
+    {
       "note_id": "nc4fe2e3ece2d",
       "path": "articles/cards/2026-12-04-nc4fe2e3ece2d.md",
       "reason": "not_covered_elsewhere"
@@ -776,7 +781,12 @@
       "note_id": "nf502d7b880b5",
       "path": "articles/cards/2026-12-04-nf502d7b880b5.md",
       "reason": "not_covered_elsewhere"
+    },
+    {
+      "note_id": "n599941080ae1",
+      "path": "articles/cards/2026-12-06-n599941080ae1.md",
+      "reason": "not_covered_elsewhere"
     }
   ],
-  "preserved_unreviewed_count": 155
+  "preserved_unreviewed_count": 157
 }

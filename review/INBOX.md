@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：186件
+- 確認待ち：188件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1408,6 +1408,14 @@
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n1f63d8cf28b1
 
+### [決着をつけなくても、語ることには価値がある――ある炎上から考える、SNSという「語る場」](../articles/cards/2026-12-04-nc36dac94d500.md)
+
+- note ID：`nc36dac94d500`
+- 公開日：2026-12-04
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nc36dac94d500
+
 ### [結論を固定したままでは、訂正はできない――誰が、何のために検証するのか。何をもって検証を終えるのか](../articles/cards/2026-12-04-nc4fe2e3ece2d.md)
 
 - note ID：`nc4fe2e3ece2d`
@@ -1423,6 +1431,14 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/nf502d7b880b5
+
+### [jyube氏の二点に「誰が・いつ・どう応じたか」の記録](../articles/cards/2026-12-06-n599941080ae1.md)
+
+- note ID：`n599941080ae1`
+- 公開日：2026-12-06
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n599941080ae1
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

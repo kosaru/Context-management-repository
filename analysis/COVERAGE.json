@@ -2771,6 +2771,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n5052e1f8d6b5": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n5052e1f8d6b5",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n519ffb4416b0": {
       "analysis_label": "第6期：2026-03-23〜05-01の残り16記事",
       "analysis_ref": "analysis/PHASE_06_2026-03-23_TO_05-01.md",
@@ -2852,6 +2869,23 @@
       "covered_title": "",
       "defer_reason": "",
       "note_id": "n53493b0a9165",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n535fb39c7a28": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n535fb39c7a28",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -4233,6 +4267,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "n7db3230a4e60": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n7db3230a4e60",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "n7de723d7b763": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -4875,6 +4926,23 @@
       "covered_title": "安全設計は未来を削るのか",
       "defer_reason": "",
       "note_id": "n8d6faf233086",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
+    "n8d701b750d38": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "n8d701b750d38",
       "recheck_after": "",
       "recheck_condition": "",
       "role": ""
@@ -7650,6 +7718,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "ndacdc3fc4159": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "ndacdc3fc4159",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "ndbb76758819a": {
       "analysis_label": "第3期：2026-03-02〜03-13",
       "analysis_ref": "analysis/PHASE_03_2026-03-02_TO_03-13.md",
@@ -8619,6 +8704,23 @@
       "recheck_condition": "",
       "role": ""
     },
+    "nf2d800c6925d": {
+      "analysis_label": "未割り当て",
+      "analysis_ref": "",
+      "analysis_state": "pending",
+      "analysis_unit": "unassigned",
+      "coverage_type": "unassigned",
+      "covered_at": "",
+      "covered_content_hash": "",
+      "covered_public_status": "",
+      "covered_published_at": "",
+      "covered_title": "",
+      "defer_reason": "",
+      "note_id": "nf2d800c6925d",
+      "recheck_after": "",
+      "recheck_condition": "",
+      "role": ""
+    },
     "nf2e527b84aef": {
       "analysis_label": "未割り当て",
       "analysis_ref": "",
@@ -9148,5 +9250,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:47:27+00:00"
+  "updated_at": "2026-12-11T06:21:36+00:00"
 }

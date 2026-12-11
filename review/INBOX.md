@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：188件
+- 確認待ち：194件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1439,6 +1439,54 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n599941080ae1
+
+### [看板を背負って語るということ――実名・商標アカウントの難しさと、匿名の言論から得られるもの](../articles/cards/2026-12-08-n7db3230a4e60.md)
+
+- note ID：`n7db3230a4e60`
+- 公開日：2026-12-08
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n7db3230a4e60
+
+### [匿名だからこそ、誠実でなければならない――匿名・実名・商標アカウントの存在意義と「語る場」を守るということ](../articles/cards/2026-12-08-nf2d800c6925d.md)
+
+- note ID：`nf2d800c6925d`
+- 公開日：2026-12-08
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nf2d800c6925d
+
+### [SNS時代の自己ブランディングの盲点――自分で作るブランドと、生き方の結果として生まれるブランド](../articles/cards/2026-12-09-n5052e1f8d6b5.md)
+
+- note ID：`n5052e1f8d6b5`
+- 公開日：2026-12-09
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n5052e1f8d6b5
+
+### [批判を使って、批判を封じる――人を救う言葉が、自己啓発ビジネスの武器になるとき](../articles/cards/2026-12-09-n535fb39c7a28.md)
+
+- note ID：`n535fb39c7a28`
+- 公開日：2026-12-09
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n535fb39c7a28
+
+### [武術や武道だけで生きることの難しさ――先人たちはなぜ正業を持つことを求め、系譜を重んじ、変えないことを大切にしてきたのか](../articles/cards/2026-12-10-n8d701b750d38.md)
+
+- note ID：`n8d701b750d38`
+- 公開日：2026-12-10
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n8d701b750d38
+
+### [礼節とは何か――仁義礼智信が揃わない礼節は、礼ではない](../articles/cards/2026-12-11-ndacdc3fc4159.md)
+
+- note ID：`ndacdc3fc4159`
+- 公開日：2026-12-11
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndacdc3fc4159
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

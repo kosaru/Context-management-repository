@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：194件
+- 確認待ち：199件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1480,6 +1480,30 @@
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n8d701b750d38
 
+### [世界は近くなった。だが、文明を保存できるのか――グローバリゼーションと異文化コミュニケーションの場の構築](../articles/cards/2026-12-11-n449f9ce4fe32.md)
+
+- note ID：`n449f9ce4fe32`
+- 公開日：2026-12-11
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n449f9ce4fe32
+
+### [「超人たれ」を他人に求めてはいけない――西洋的な価値観と、自らを律するということ](../articles/cards/2026-12-11-n863e43e363a2.md)
+
+- note ID：`n863e43e363a2`
+- 公開日：2026-12-11
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n863e43e363a2
+
+### [「国は教育に口出しすべきではない」と語る人々は、何をしているのか――自称リベラルとして問いたい、民主主義と教育と政治的動員](../articles/cards/2026-12-11-nb5560712a40a.md)
+
+- note ID：`nb5560712a40a`
+- 公開日：2026-12-11
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nb5560712a40a
+
 ### [礼節とは何か――仁義礼智信が揃わない礼節は、礼ではない](../articles/cards/2026-12-11-ndacdc3fc4159.md)
 
 - note ID：`ndacdc3fc4159`
@@ -1487,6 +1511,22 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/ndacdc3fc4159
+
+### [西洋哲学は格好いい。東洋哲学はダサい。――本当にそうなのか？](../articles/cards/2026-12-12-n6863583ee3e7.md)
+
+- note ID：`n6863583ee3e7`
+- 公開日：2026-12-12
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n6863583ee3e7
+
+### [日本の国防に本当に必要なものは何か――メディアの報道に踊らされず、専守防衛を実行できる国を考える](../articles/cards/2026-12-12-n84b02dbfe537.md)
+
+- note ID：`n84b02dbfe537`
+- 公開日：2026-12-12
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n84b02dbfe537
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

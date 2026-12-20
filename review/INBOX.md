@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：199件
+- 確認待ち：207件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1527,6 +1527,70 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n84b02dbfe537
+
+### [こういう思想で生成AIを育てられないかという妄想をしてみた](../articles/cards/2026-12-14-ndb66a6398fd0.md)
+
+- note ID：`ndb66a6398fd0`
+- 公開日：2026-12-14
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndb66a6398fd0
+
+### [弟子を育てるということ――沖縄空手の先達から、弟子に対する仁を考える](../articles/cards/2026-12-16-n73ed26eb8254.md)
+
+- note ID：`n73ed26eb8254`
+- 公開日：2026-12-16
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n73ed26eb8254
+
+### [日本は、どのような覚悟を持って国を守るのか――原潜保有論を突き詰めた先に見えてきた国家防衛戦略と、『沈黙の艦隊』の二人の覚悟](../articles/cards/2026-12-16-n74655c9af78f.md)
+
+- note ID：`n74655c9af78f`
+- 公開日：2026-12-16
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n74655c9af78f
+
+### [権力を監視するというメディアは、誰の権力を監視しているのか――辺野古沖ボート転覆事故、その後の報道から考える](../articles/cards/2026-12-16-ndb32f2657829.md)
+
+- note ID：`ndb32f2657829`
+- 公開日：2026-12-16
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/ndb32f2657829
+
+### [武術や護身術のセミナーは、デパ地下の試食と同じだ――技を集めることと、武道を修めること](../articles/cards/2026-12-18-n2815a2ac5ae1.md)
+
+- note ID：`n2815a2ac5ae1`
+- 公開日：2026-12-18
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n2815a2ac5ae1
+
+### [参加歴を実力に変える人間――自衛隊員死亡事件から考える、人脈と権威の利用](../articles/cards/2026-12-19-n741904802e09.md)
+
+- note ID：`n741904802e09`
+- 公開日：2026-12-19
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n741904802e09
+
+### [大臣が隠す理由と、組織が隠す理由――陸上自衛隊員死亡事件から考える文民統制と組織の責任](../articles/cards/2026-12-19-nd26849676837.md)
+
+- note ID：`nd26849676837`
+- 公開日：2026-12-19
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nd26849676837
+
+### [オタクが理念を宗教化し、信者を作るとき――武術・護身術・私的訓練から考える](../articles/cards/2026-12-20-n79226f533333.md)
+
+- note ID：`n79226f533333`
+- 公開日：2026-12-20
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n79226f533333
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

@@ -72,15 +72,13 @@
 
 ## 監査の入口
 
-回答前の問い変形を止める場合は、まず次を読む。
+通常の回答前監査では、まず [回答前監査――大前提と根本の型](context/PRE_RESPONSE_AUDIT.md) を参照する。大前提・東洋哲学に基づく型・忠実さと誠実さの区別に照らして判断・応答を監査する。
 
-1. `context/PRE_RESPONSE_AUDIT.md`
-2. `context/PRE_RESPONSE_AUDIT_REGRESSION.md`
-3. `analysis/incidents/INCIDENT_002_AI_MOUNTED_AND_INVENTED_SUSTAINABLE_MASS_PRODUCTION.md`
-4. `analysis/incidents/INCIDENT_003_AI_REOPENED_REJECTED_ESCAPE_HATCHES.md`
-5. `analysis/incidents/INCIDENT_004_AI_PREMATURE_CLOSURE_AND_CONCLUSION_SEEKING.md`
-6. `analysis/incidents/INCIDENT_005_AI_REPACKAGED_USER_PROPOSITIONS.md`
-7. `analysis/incidents/INCIDENT_006_AI_REDEFINED_AND_REFUTED_USER_OBSERVATION.md`
+判断が難しい場合、問題が発生した場合、検証・修復が必要な場合には、次から該当する資料を参照する。通常の応答ですべてを毎回読む必要はない。
+
+1. [従来の詳細監査基準（全文保存）](context/PRE_RESPONSE_AUDIT_DETAILS.md)
+2. [回帰テスト](context/PRE_RESPONSE_AUDIT_REGRESSION.md)
+3. [事故記録一覧](analysis/incidents/README.md)（個別事故の原発言・修復経緯を確認する場合）
 
 既存の安定化監査を確認する場合は、次を読む。
 

@@ -80,6 +80,8 @@
 2. [回帰テスト](context/PRE_RESPONSE_AUDIT_REGRESSION.md)
 3. [事故記録一覧](analysis/incidents/README.md)（個別事故の原発言・修復経緯を確認する場合）
 
+監査基準そのものの見直しはユーザーの判断で実施する。見直しを行う場合は [監査基準の見直し方法](context/PRE_RESPONSE_AUDIT_REVIEW_METHOD.md) を参照する。
+
 既存の安定化監査を確認する場合は、次を読む。
 
 1. `analysis/STABILIZATION_AUDIT_ARRIVAL_POINT_2026-07-28.md`

@@ -2,7 +2,7 @@
 
 このファイルは自動生成する。新着カードの件数ではなく、既存の解析カバレッジとの差分だけを表示する。
 
-- 確認待ち：207件
+- 確認待ち：216件
 - 責任ある保留：0件
 - 直近同期の取得失敗：0件
 
@@ -1591,6 +1591,78 @@
 - 理由：new_or_unassigned
 - 既存解析：なし
 - 公開本文：https://note.com/shirokuma1970/n/n79226f533333
+
+### [小説家になろうは、生成AI時代の事業機会を自ら閉ざしていないか――作家が出版社を必要としなくなる時代](../articles/cards/2026-12-20-n924f7e7c07c9.md)
+
+- note ID：`n924f7e7c07c9`
+- 公開日：2026-12-20
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n924f7e7c07c9
+
+### [生成AIに、私の問いを理解するための質問をしてもらう――思考傾向から考えるAI監査の実験](../articles/cards/2026-12-21-nc46ef491a562.md)
+
+- note ID：`nc46ef491a562`
+- 公開日：2026-12-21
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nc46ef491a562
+
+### [情報を持つ側の責任――何を隠し、隠したことをどう使うのか](../articles/cards/2026-12-21-nc54f7932491d.md)
+
+- note ID：`nc54f7932491d`
+- 公開日：2026-12-21
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nc54f7932491d
+
+### [生成AIが、私の問いを理解するために問い返してきた――擦り寄りと議論の負担から考えるAI監査の実験、その後](../articles/cards/2026-12-22-n912b63539fc4.md)
+
+- note ID：`n912b63539fc4`
+- 公開日：2026-12-22
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n912b63539fc4
+
+### [AIは計画経済を救えるのか――斎藤幸平の民主的計画経済に感じる根本的な疑問](../articles/cards/2026-12-22-nb85153008389.md)
+
+- note ID：`nb85153008389`
+- 公開日：2026-12-22
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nb85153008389
+
+### [忠実であることと、誠実であることは違う――気候変動対策の構造の中に、民衆はいるのか](../articles/cards/2026-12-22-nfc02c5f22292.md)
+
+- note ID：`nfc02c5f22292`
+- 公開日：2026-12-22
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nfc02c5f22292
+
+### [生成AIとのコミュニケーションは、監査基準を増やし続ければ改善するのか](../articles/cards/2026-12-23-n0ee66a677aa9.md)
+
+- note ID：`n0ee66a677aa9`
+- 公開日：2026-12-23
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/n0ee66a677aa9
+
+### [生成AIは、私たちが何を求めているのかまで分かるのか――見過ごされている能力の違い](../articles/cards/2026-12-23-nb362e1379bbb.md)
+
+- note ID：`nb362e1379bbb`
+- 公開日：2026-12-23
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nb362e1379bbb
+
+### [AIが超知能になっても、地球の資源は無限にならない――知能爆発と文明の二つの時計](../articles/cards/2026-12-25-nf08146317e7f.md)
+
+- note ID：`nf08146317e7f`
+- 公開日：2026-12-25
+- 理由：new_or_unassigned
+- 既存解析：なし
+- 公開本文：https://note.com/shirokuma1970/n/nf08146317e7f
 
 ### [004.未来の安心を作る「消費税＋ベーシックインカム二段階安定装置」](../articles/cards/2026-01-31-nbe506f1f292b.md)
 

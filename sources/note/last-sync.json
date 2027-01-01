@@ -676,17 +676,17 @@
     ],
     "termination_reason": "explicit_last_page"
   },
-  "events_written": 9,
+  "events_written": 1,
   "failure_count": 0,
   "failures": [],
-  "fetched_count": 9,
+  "fetched_count": 566,
   "limit": 0,
   "metadata_change_count": 0,
   "missing_from_public_index_count": 0,
-  "new_card_count": 9,
+  "new_card_count": 0,
   "profile": "https://note.com/shirokuma1970",
-  "recorded_at": "2026-12-27T10:09:35+00:00",
+  "recorded_at": "2027-01-01T11:53:15+00:00",
   "seen_note_ids": 566,
-  "source_changed_count": 9,
-  "verify_all": false
+  "source_changed_count": 1,
+  "verify_all": true
 }
